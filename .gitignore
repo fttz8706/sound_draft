@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本地任务、稿件与前端构建
+.data/
+node_modules/
